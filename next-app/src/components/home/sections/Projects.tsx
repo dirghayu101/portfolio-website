@@ -45,15 +45,20 @@ export const ProjectsSection = () => {
                       </li>
                     ))}
                   </ul>
-                  <a href={project.link} target="_blank" rel="noopener noreferrer">
-                    <button
-                      className="bg-white text-gray-950 h-12 w-full md:w-auto px-6 rounded-xl font-semibold inline-flex items-center justify-center gap-2 mt-8"
-                      type="button"
-                    >
-                      <span> {project.cta}</span>
-                      <ArrowUpRightIcon className="size-4" />
-                    </button>
-                  </a>
+                  <div className="flex flex-col md:flex-row gap-3 mt-8">
+                    {project.links.map((link) => (
+                      <a
+                        key={link.href}
+                        href={link.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="bg-white text-gray-950 h-12 w-full md:w-auto px-6 rounded-xl font-semibold whitespace-nowrap inline-flex items-center justify-center gap-2"
+                      >
+                        <span>{link.title}</span>
+                        <ArrowUpRightIcon className="size-4" />
+                      </a>
+                    ))}
+                  </div>
                 </div>
                 <div className="relative">
                   <Image

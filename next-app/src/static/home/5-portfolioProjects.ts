@@ -2,8 +2,51 @@ import aToZMovingImage from "@/assets/images/aToZMoving.png";
 import webBuilder from "@/assets/images/webBuilder.png";
 import cypher from "@/assets/images/cypher.png";
 import lyra from "@/assets/images/lyra.png"
+import mashricApp from "@/assets/images/mashricApp.png";
+import mashricWebsite from "@/assets/images/mashricWebsite.jpg";
 
 const projects = [
+  {
+    company: "Merit Group of Companies",
+    year: "2026",
+    title: "Mashric Mobile App",
+    results: [
+      {
+        title:
+          "Built and shipped the Mashric ordering app for iOS and Android with React Native: customers browse the menu, customize drinks, pay, and follow their order live.",
+      },
+      {
+        title:
+          "Designed a multi-store menu architecture with shared product catalogs, store-specific pricing and availability, configurable options, and dynamic cart reconciliation.",
+      },
+      {
+        title:
+          "Backed by a Supabase/PostgreSQL backend, a Next.js operations dashboard, and a Capacitor-based iPad terminal used in store.",
+      },
+    ],
+    links: [
+      { title: "App Store", href: "https://apps.apple.com/ca/app/mashric/id6787435602" },
+      { title: "Google Play", href: "https://play.google.com/store/apps/details?id=com.mashric.app" },
+    ],
+    image: mashricApp,
+  },
+  {
+    company: "Merit Group of Companies",
+    year: "2026",
+    title: "Mashric Website",
+    results: [
+      {
+        title:
+          "The public home of the Mashric brand, presenting its menu, store locations, and coffee philosophy.",
+      },
+      {
+        title:
+          "Part of the same Mashric platform as the mobile app, operations dashboard, and in-store terminal.",
+      },
+    ],
+    links: [{ title: "Visit Website", href: "https://www.mashric.com" }],
+    image: mashricWebsite,
+  },
   {
     company: "Personal Project",
     year: "2025",
@@ -18,10 +61,8 @@ const projects = [
           "Implemented real-time sandboxed environments with E2B Code Interpreter, allowing instant preview and execution of generated Next.js applications.",
       },
     ],
-    link: "https://web-builder-gray-one.vercel.app/",
+    links: [{ title: "Try for yourself", href: "https://web-builder-gray-one.vercel.app/" }],
     image: webBuilder,
-    cta: "Try for yourself",
-
   },
   {
     company: "Personal Project",
@@ -41,9 +82,8 @@ const projects = [
           "Integrated Polar.sh subscription system for premium tiers, usage tracking, and access control for meetings and AI agents.",
       },
     ],
-    link: "https://lyra-seven-virid.vercel.app/sign-in",
+    links: [{ title: "Try for yourself", href: "https://lyra-seven-virid.vercel.app/sign-in" }],
     image: lyra,
-    cta: "Try for yourself",
   },
   {
     company: "A-Z Moving",
@@ -63,9 +103,8 @@ const projects = [
           "Enhanced reporting dashboards, enabling faster and more informed decision-making.",
       },
     ],
-    link: "https://drive.google.com/file/d/1oMBIHKIvWaGN31YHJi6r3EiSEgBiD71s/view",
+    links: [{ title: "Case Study", href: "https://drive.google.com/file/d/1oMBIHKIvWaGN31YHJi6r3EiSEgBiD71s/view" }],
     image: aToZMovingImage,
-    cta: "Case Study",
   },
 ];
 
