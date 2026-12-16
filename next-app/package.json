@@ -41,5 +41,11 @@
     "postcss": "^8.5.31",
     "tailwindcss": "^3.4.19",
     "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "postcss-selector-parser": "^6.1.5",
+    "effect": "^3.22.6",
+    "deepmerge-ts": "^8.0.2",
+    "css-what": "^8.1.0"
   }
 }

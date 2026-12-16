@@ -1,5 +1,5 @@
 # Use official Postgres image
-FROM postgres:16
+FROM postgres:16.16
 
 # Install envsubst (which is part of the GNU `gettext` package)
 # Helps in substituting env values in our scripts files.
